@@ -21,8 +21,8 @@ Automated end-to-end test for the [Authorized Partner](https://authorized-partne
 1. Clone this repository:
 
    ```bash
-   git clone <repo-url>
-   cd <repo-folder>
+   git clone https://github.com/madhubikram/signup-email-verification-automation.git
+   cd signup-email-verification-automation
    ```
 
 2. Install dependencies:
@@ -90,6 +90,6 @@ YopMail occasionally shows a CAPTCHA. When this happens:
 │   └── test_doc2.png                      # Additional test document
 ├── playwright.config.ts                   # Playwright configuration
 ├── package.json                           # Project dependencies
-├── test_report.html                       # Test report (open in browser, print to PDF)
+├── demo_video.mp4                         # Demo video of the automated test
 └── README.md                              # This file
 ```
